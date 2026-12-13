@@ -1,0 +1,9 @@
+{
+  "version": "1.10.2",
+  "file": "app-1.10.2.asar",
+  "sha256": "e3f6c672cf1ce2d911f973db3889ae0b949d841bce86188fd9d45de08e091390",
+  "electron": "45.4.1",
+  "fullUrl": "https://github.com/izmirpeyzaj/buluthub-guncelleme/releases/latest",
+  "notes": "Güncellemeler artık internet üzerinden geliyor.",
+  "date": "2026-12-13T16:24:33.875Z"
+}
